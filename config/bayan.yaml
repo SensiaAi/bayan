@@ -1,0 +1,11 @@
+# Bayan mechanism — part of Sensia v1.0 (template, no secrets)
+mechanism:
+  name: Bayan
+  organization: SensiaAi
+  model: Sensia v1.0
+  status: configured-not-connected
+endpoint:
+  base_url_env: BAYAN_BASE_URL
+  api_key_env: BAYAN_API_KEY
+integrations: [dify, langgraph, n8n, flowise, open-webui]
+model_families: [qwen, llama, mistral, gemma, deepseek, phi]
